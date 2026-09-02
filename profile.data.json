@@ -1,0 +1,97 @@
+{
+  "identity": {
+    "brand": "WIZZ",
+    "realName": "Jithin Rishi",
+    "username": "WizzBot-offi",
+    "tagline": "I build things to understand them — then break them to understand them better.",
+    "location": "Kerala, India",
+    "mode": "BUILD",
+    "status": "EXPERIMENTING"
+  },
+  "boot": {
+    "prompt": "WIZZ@GITHUB:~$",
+    "command": "./boot.sh --mode=lab",
+    "lines": [
+      { "tag": "SYS",  "text": "kernel: wizzlab-5.4.0-aarch64" },
+      { "tag": "OK",   "text": "mounting identity" },
+      { "tag": "OK",   "text": "loading nocturnal-ai" },
+      { "tag": "OK",   "text": "attaching wizzbot_v3 (esp32-s3)" },
+      { "tag": "OK",   "text": "linking neural-reflex" },
+      { "tag": "WARN", "text": "2dgame: unstable, still iterating" },
+      { "tag": "OK",   "text": "scanning lab experiments" },
+      { "tag": "OK",   "text": "experimental systems online" }
+    ],
+    "env": [
+      { "key": "USER",   "value": "Wizz" },
+      { "key": "MODE",   "value": "BUILD" },
+      { "key": "STATUS", "value": "EXPERIMENTING" },
+      { "key": "LAB",    "value": "OPEN" }
+    ]
+  },
+  "whoami": "Builder. I like picking ideas apart to see what's inside, then putting them back together — usually different from how I found them. I work across AI, embedded systems, web, and whatever else breaks in an interesting way. Nocturnal is my main thing right now. WizzBot V3 is the hardware side. Everything else lives in the lab.",
+  "activeBuilds": [
+    {
+      "id": "nocturnal",
+      "name": "NOCTURNAL AI",
+      "status": "ACTIVE",
+      "type": "Full-Stack AI Assistant",
+      "description": "Self-hosted multi-mode AI assistant. Flash for speed, Insight for depth, Abyss for unrestricted exploration, Auto for routing. Live web search, vision, voice I/O, BYOK. Supabase-backed isolation with encrypted key storage.",
+      "stack": ["Node.js", "Express", "NVIDIA NIM", "Supabase", "Tavily"],
+      "highlight": "Planner/router architecture — the model decides how to answer before it answers."
+    },
+    {
+      "id": "wizzbot-v3",
+      "name": "WIZZBOT V3",
+      "status": "IN PROGRESS",
+      "type": "IoT / Embedded AI Robot",
+      "description": "Next-gen physical AI companion. ESP32-S3 N16R8 brain, INMP441 mic, MAX98357A speaker, VL53L0X ToF, ST7735 display, MPU6050. Battery-powered with 3D printed body. Planned: voice recognition + TTS on-device.",
+      "stack": ["ESP32-S3", "C", "Arduino", "I2S"],
+      "highlight": "16MB Flash, 8MB PSRAM — real compute headroom on the edge."
+    }
+  ],
+  "builtProjects": [
+    {
+      "name": "NEURAL REFLEX",
+      "status": "LIVE",
+      "type": "Web Game",
+      "description": "Reaction-time game with global leaderboard and personal bests. Supabase for score storage. Cinematic dark UI, keyboard + touch, particle effects.",
+      "stack": ["JavaScript", "Supabase", "CSS"]
+    },
+    {
+      "name": "2DGAME",
+      "status": "ITERATING",
+      "type": "Experiment / Game",
+      "description": "2D game project. Still being shaped.",
+      "stack": ["JavaScript", "HTML Canvas"]
+    },
+    {
+      "name": "WIZZBOT V2",
+      "status": "ARCHIVED",
+      "type": "IoT Robot",
+      "description": "Previous robot generation. ESP8266/NodeMCU, OLED display, ultrasonic sensor, MQTT via Adafruit IO.",
+      "stack": ["ESP8266", "MQTT", "C++", "Adafruit IO"]
+    }
+  ],
+  "lab": [
+    { "area": "AI",        "items": ["LLM API experiments", "vision systems", "model routing", "prompt engineering"] },
+    { "area": "Embedded",  "items": ["Arduino", "ESP8266", "ESP32", "sensor arrays", "I2S audio", "ToF ranging"] },
+    { "area": "IoT",       "items": ["MQTT", "Adafruit IO", "hardware-to-cloud bridges"] },
+    { "area": "Web",       "items": ["vanilla JS", "Node.js", "REST APIs", "real-time systems"] },
+    { "area": "Networking","items": ["Cisco Packet Tracer", "VLANs", "subnetting", "DHCP", "IPv4 routing"] },
+    { "area": "Systems",   "items": ["Linux", "bash", "C programming", "security engineering"] },
+    { "area": "3D / Tools","items": ["Maya", "3D printing", "hardware prototyping"] },
+    { "area": "Games",     "items": ["reaction systems", "game loops", "leaderboard backends"] }
+  ],
+  "stack": {
+    "Languages":    ["C", "JavaScript", "HTML", "CSS", "Python"],
+    "Backend":      ["Node.js", "Express.js", "REST APIs"],
+    "AI":           ["NVIDIA NIM", "LLM APIs", "Vision", "AI routing"],
+    "Database":     ["Supabase", "MQTT", "Adafruit IO"],
+    "Embedded":     ["Arduino", "ESP8266", "ESP32-S3"],
+    "Networking":   ["Cisco Packet Tracer", "IPv4", "VLANs", "DHCP"],
+    "Tools":        ["Git", "GitHub", "Vercel", "Linux", "Maya"]
+  },
+  "links": {
+    "github": "https://github.com/WizzBot-offi"
+  }
+}
