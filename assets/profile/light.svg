@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-label="Wizz engineering terminal boot sequence">
+  <title>WIZZ — Jithin Rishi — Engineering Lab</title>
+  <desc>Animated terminal boot sequence for Wizz's GitHub profile. Shows system initialization, active projects, and current build status.</desc>
+
+  <!-- Background -->
+  <rect width="800" height="480" fill="#FAFAFA"/>
+
+  <!-- Static fallback layer — readable if animation doesn't run; animations will override at full opacity -->
+  <g id="static-fallback" opacity="0.22">
+    <text x="38" y="148" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">WIZZ@GITHUB:~$ ./boot.sh --mode=lab</text>
+    <text x="38" y="166" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ SYS  ] kernel: wizzlab-5.4.0-aarch64</text>
+    <text x="38" y="184" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ OK   ] mounting identity</text>
+    <text x="38" y="202" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ OK   ] loading nocturnal-ai</text>
+    <text x="38" y="220" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ OK   ] attaching wizzbot_v3 (esp32-s3)</text>
+    <text x="38" y="238" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ OK   ] linking neural-reflex</text>
+    <text x="38" y="256" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ WARN ] 2dgame: unstable, still iterating</text>
+    <text x="38" y="274" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ OK   ] scanning lab experiments</text>
+    <text x="38" y="292" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  [ OK   ] experimental systems online</text>
+    <text x="38" y="310" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"></text>
+    <text x="38" y="328" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  USER      : Wizz</text>
+    <text x="38" y="346" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  MODE      : BUILD</text>
+    <text x="38" y="364" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  STATUS    : EXPERIMENTING</text>
+    <text x="38" y="382" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">  LAB       : OPEN</text>
+    <text x="38" y="400" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"></text>
+    <text x="38" y="418" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">WIZZ@GITHUB:~$ _</text>
+  </g>
+
+  <!-- Subtle scanlines -->
+  <g opacity="1">
+    <line x1="0" y1="0" x2="800" y2="0" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="3" x2="800" y2="3" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="6" x2="800" y2="6" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="9" x2="800" y2="9" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="12" x2="800" y2="12" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="15" x2="800" y2="15" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="18" x2="800" y2="18" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="21" x2="800" y2="21" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="24" x2="800" y2="24" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="27" x2="800" y2="27" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="30" x2="800" y2="30" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="33" x2="800" y2="33" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="36" x2="800" y2="36" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="39" x2="800" y2="39" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="42" x2="800" y2="42" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="45" x2="800" y2="45" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="48" x2="800" y2="48" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="51" x2="800" y2="51" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="54" x2="800" y2="54" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="57" x2="800" y2="57" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="60" x2="800" y2="60" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="63" x2="800" y2="63" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="66" x2="800" y2="66" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="69" x2="800" y2="69" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="72" x2="800" y2="72" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="75" x2="800" y2="75" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="78" x2="800" y2="78" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="81" x2="800" y2="81" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="84" x2="800" y2="84" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="87" x2="800" y2="87" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="90" x2="800" y2="90" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="93" x2="800" y2="93" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="96" x2="800" y2="96" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="99" x2="800" y2="99" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="102" x2="800" y2="102" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="105" x2="800" y2="105" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="108" x2="800" y2="108" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="111" x2="800" y2="111" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="114" x2="800" y2="114" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="117" x2="800" y2="117" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="120" x2="800" y2="120" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="123" x2="800" y2="123" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="126" x2="800" y2="126" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="129" x2="800" y2="129" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="132" x2="800" y2="132" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="135" x2="800" y2="135" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="138" x2="800" y2="138" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="141" x2="800" y2="141" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="144" x2="800" y2="144" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="147" x2="800" y2="147" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="150" x2="800" y2="150" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="153" x2="800" y2="153" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="156" x2="800" y2="156" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="159" x2="800" y2="159" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="162" x2="800" y2="162" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="165" x2="800" y2="165" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="168" x2="800" y2="168" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="171" x2="800" y2="171" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="174" x2="800" y2="174" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="177" x2="800" y2="177" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="180" x2="800" y2="180" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="183" x2="800" y2="183" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="186" x2="800" y2="186" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="189" x2="800" y2="189" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="192" x2="800" y2="192" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="195" x2="800" y2="195" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="198" x2="800" y2="198" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="201" x2="800" y2="201" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="204" x2="800" y2="204" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="207" x2="800" y2="207" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="210" x2="800" y2="210" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="213" x2="800" y2="213" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="216" x2="800" y2="216" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="219" x2="800" y2="219" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="222" x2="800" y2="222" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="225" x2="800" y2="225" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="228" x2="800" y2="228" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="231" x2="800" y2="231" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="234" x2="800" y2="234" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="237" x2="800" y2="237" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="240" x2="800" y2="240" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="243" x2="800" y2="243" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="246" x2="800" y2="246" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="249" x2="800" y2="249" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="252" x2="800" y2="252" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="255" x2="800" y2="255" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="258" x2="800" y2="258" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="261" x2="800" y2="261" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="264" x2="800" y2="264" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="267" x2="800" y2="267" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="270" x2="800" y2="270" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="273" x2="800" y2="273" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="276" x2="800" y2="276" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="279" x2="800" y2="279" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="282" x2="800" y2="282" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="285" x2="800" y2="285" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="288" x2="800" y2="288" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="291" x2="800" y2="291" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="294" x2="800" y2="294" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="297" x2="800" y2="297" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="300" x2="800" y2="300" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="303" x2="800" y2="303" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="306" x2="800" y2="306" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="309" x2="800" y2="309" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="312" x2="800" y2="312" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="315" x2="800" y2="315" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="318" x2="800" y2="318" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="321" x2="800" y2="321" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="324" x2="800" y2="324" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="327" x2="800" y2="327" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="330" x2="800" y2="330" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="333" x2="800" y2="333" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="336" x2="800" y2="336" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="339" x2="800" y2="339" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="342" x2="800" y2="342" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="345" x2="800" y2="345" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="348" x2="800" y2="348" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="351" x2="800" y2="351" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="354" x2="800" y2="354" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="357" x2="800" y2="357" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="360" x2="800" y2="360" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="363" x2="800" y2="363" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="366" x2="800" y2="366" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="369" x2="800" y2="369" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="372" x2="800" y2="372" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="375" x2="800" y2="375" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="378" x2="800" y2="378" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="381" x2="800" y2="381" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="384" x2="800" y2="384" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="387" x2="800" y2="387" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="390" x2="800" y2="390" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="393" x2="800" y2="393" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="396" x2="800" y2="396" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="399" x2="800" y2="399" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="402" x2="800" y2="402" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="405" x2="800" y2="405" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="408" x2="800" y2="408" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="411" x2="800" y2="411" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="414" x2="800" y2="414" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="417" x2="800" y2="417" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="420" x2="800" y2="420" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="423" x2="800" y2="423" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="426" x2="800" y2="426" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="429" x2="800" y2="429" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="432" x2="800" y2="432" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="435" x2="800" y2="435" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="438" x2="800" y2="438" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="441" x2="800" y2="441" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="444" x2="800" y2="444" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="447" x2="800" y2="447" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="450" x2="800" y2="450" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="453" x2="800" y2="453" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="456" x2="800" y2="456" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="459" x2="800" y2="459" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="462" x2="800" y2="462" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="465" x2="800" y2="465" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="468" x2="800" y2="468" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="471" x2="800" y2="471" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="474" x2="800" y2="474" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+    <line x1="0" y1="477" x2="800" y2="477" stroke="rgba(0,0,0,0.02)" stroke-width="1"/>
+  </g>
+
+  <!-- Hero name — always visible, no animation needed -->
+  <text x="20" y="52" fill="#141414" font-size="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-weight="700" letter-spacing="-1">WIZZ</text>
+  <text x="20" y="72" fill="#666666" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" letter-spacing="3">Jithin Rishi</text>
+
+  <!-- Accent line under name -->
+  <line x1="20" y1="80" x2="220" y2="80" stroke="#D0E4FA" stroke-width="1"/>
+
+  <!-- Terminal box -->
+  <rect x="20" y="96" width="760" height="342" fill="#F2F2F2" rx="2" ry="2"/>
+  <rect x="20" y="96" width="760" height="342" fill="none" stroke="#D0D0D0" stroke-width="1" rx="2" ry="2"/>
+
+  <!-- Terminal header bar -->
+  <rect x="20" y="96" width="760" height="20" fill="#EBEBEB" rx="2" ry="2"/>
+  <rect x="20" y="106" width="760" height="10" fill="#EBEBEB"/>
+  <text x="38" y="110" fill="#AAAAAA" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">wizzlab — bash</text>
+  <!-- Terminal window dots -->
+  <circle cx="730" cy="106" r="4" fill="#C0C0C0"/>
+  <circle cx="744" cy="106" r="4" fill="#C0C0C0"/>
+  <circle cx="758" cy="106" r="4" fill="#D0E4FA"/>
+
+  <!-- Separator -->
+  <line x1="20" y1="116" x2="780" y2="116" stroke="#D0D0D0" stroke-width="1"/>
+
+  <!-- === ANIMATED CONTENT === -->
+
+  <!-- Command prompt line -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0457;0.0467;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+    <text x="38" y="148" fill="#1A6FD4" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">WIZZ@GITHUB:~$</text>
+    <text x="137" y="148" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">./boot.sh --mode=lab</text>
+  </g>
+
+  <!-- Boot lines -->
+  
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1220;0.1230;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="166" fill="#888888" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ SYS  ]</text>
+      <text x="102" y="166" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">kernel: wizzlab-5.4.0-aarch64</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1494;0.1504;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="184" fill="#1A7A3F" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ OK   ]</text>
+      <text x="102" y="184" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">mounting identity</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1768;0.1778;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="202" fill="#1A7A3F" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ OK   ]</text>
+      <text x="102" y="202" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">loading nocturnal-ai</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2043;0.2053;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="220" fill="#1A7A3F" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ OK   ]</text>
+      <text x="102" y="220" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">attaching wizzbot_v3 (esp32-s3)</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2317;0.2327;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="238" fill="#1A7A3F" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ OK   ]</text>
+      <text x="102" y="238" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">linking neural-reflex</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2591;0.2601;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="256" fill="#A06020" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ WARN ]</text>
+      <text x="102" y="256" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">2dgame: unstable, still iterating</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2866;0.2876;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="274" fill="#1A7A3F" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ OK   ]</text>
+      <text x="102" y="274" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">scanning lab experiments</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3140;0.3150;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="292" fill="#1A7A3F" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">[ OK   ]</text>
+      <text x="102" y="292" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">experimental systems online</text>
+    </g>
+
+  <!-- Separator line between boot and env -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3796;0.3806;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+    <line x1="38" y1="319" x2="762" y2="319" stroke="#C0C0C0" stroke-width="1"/>
+  </g>
+
+  <!-- Env block -->
+  
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3948;0.3958;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="328" fill="#666666" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">USER      </text>
+      <text x="116" y="328" fill="#1A6FD4" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">:</text>
+      <text x="126" y="328" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">Wizz</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4223;0.4233;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="346" fill="#666666" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">MODE      </text>
+      <text x="116" y="346" fill="#1A6FD4" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">:</text>
+      <text x="126" y="346" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">BUILD</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4497;0.4507;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="364" fill="#666666" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">STATUS    </text>
+      <text x="116" y="364" fill="#1A6FD4" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">:</text>
+      <text x="126" y="364" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">EXPERIMENTING</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4771;0.4781;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+      <text x="38" y="382" fill="#666666" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">LAB       </text>
+      <text x="116" y="382" fill="#1A6FD4" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">:</text>
+      <text x="126" y="382" fill="#141414" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">OPEN</text>
+    </g>
+
+  <!-- Separator before closing prompt -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5427;0.5437;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+    <line x1="38" y1="409" x2="762" y2="409" stroke="#C0C0C0" stroke-width="1"/>
+  </g>
+
+  <!-- Closing prompt -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5579;0.5589;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+    <text x="38" y="418" fill="#1A6FD4" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">WIZZ@GITHUB:~$</text>
+  </g>
+
+  <!-- Blinking cursor -->
+  <g>
+    <rect x="137" y="407" width="7" height="13" fill="#1A6FD4" rx="1"/>
+    
+    <animate attributeName="opacity" values="0;0;1;1;0;0;1;1;0" keyTimes="0;0.6189;0.6265;0.6951;0.7027;0.7713;0.7790;0.8476;1" dur="6.56s" fill="freeze" calcMode="discrete"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0" dur="6.56s" fill="freeze"/>
+  </g>
+
+</svg>
