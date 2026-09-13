@@ -125,4 +125,5 @@ The only way I actually learn anything is by building it.
 WIZZ@GITHUB:~$ connect
 ```
 
-→ [`github.com/WizzLabs`](https://github.com/WizzLabs)
+Connect   → [`github.com/WizzLabs`](https://github.com/WizzLabs)
+Portfolio → [`wizzlabs.pages.dev/`](https://wizzlabs.pages.dev/)
